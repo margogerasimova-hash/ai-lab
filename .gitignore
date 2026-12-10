@@ -1,0 +1,6 @@
+# секрети
+.env
+
+# залишки Python
+__pycache__/
+.venv/
